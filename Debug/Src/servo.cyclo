@@ -1,0 +1,5 @@
+../Src/servo.c:11:6:GPIO_Init	1
+../Src/servo.c:22:6:ADC1_Init	1
+../Src/servo.c:34:6:TIM2_Init	1
+../Src/servo.c:44:6:TIM4_ms_Delay	2
+../Src/servo.c:53:6:Servo_Set_Angle	3

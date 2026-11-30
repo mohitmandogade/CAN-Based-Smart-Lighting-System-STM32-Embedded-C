@@ -1,0 +1,6 @@
+../Src/ir.c:7:6:GPIO_Init	1
+../Src/ir.c:15:6:TIM3_ms_Delay	2
+../Src/ir.c:25:6:EXTI0_Init	1
+../Src/ir.c:30:6:EXTI0_IRQHandler	1
+../Src/ir.c:37:6:NVIC_Init	1
+../Src/ir.c:41:9:IR_Read	1
